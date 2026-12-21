@@ -4,7 +4,7 @@ using System.Text;
 
 namespace OOPLexNet2026
 {
-    internal class Vehicle
+    internal class Vehicle : IDrivable
     {
         public string Brand { get; set; }
 
@@ -15,11 +15,11 @@ namespace OOPLexNet2026
 
         public string Drive(int distance)
         {
-            return $"{GetType().Name} drove for {distance} km"; 
+            return $"{GetType().Name} drove for {distance} km";
         }
     }
 
-    internal class Car : Vehicle
+    internal class Car : Vehicle, IDrivable
     {
         public string CarModel { get; set; }
         public Car(string brand, string carmodel) : base(brand)
