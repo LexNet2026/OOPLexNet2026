@@ -4,6 +4,17 @@
     {
         static void Main(string[] args)
         {
+
+            //List<string> strings = new List<string>();
+
+            //strings.
+
+            string name = "Kalle";
+            string res = name.AddString("Anka");
+            Console.WriteLine(res);
+            Console.ReadKey();
+            
+            
             //Part1();
             Vehicle v = new Vehicle("Volvo");
             Car c = new Car("BMW", "E39");
