@@ -12,6 +12,7 @@
             string name = "Kalle";
             string res = name.AddString("Anka");
             Console.WriteLine(res);
+            Console.WriteLine($"Long string: {res.IsLong}");
             Console.ReadKey();
             
             
