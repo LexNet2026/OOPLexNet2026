@@ -37,4 +37,15 @@ namespace OOPLexNet2026
             Console.WriteLine("Car stopped!");
         }
     }
+    internal class Saab : Car
+    {
+        public Saab(string carmodel = "900") : base("SAAB", carmodel) 
+        { 
+        }
+
+        public string SpecialMethod()
+        {
+            return "From Saab"; 
+        }
+    }
 }

@@ -7,11 +7,45 @@
             //Part1();
             Vehicle v = new Vehicle("Volvo");
             Car c = new Car("BMW", "E39");
+            Saab s = new Saab();
+            //Console.WriteLine(v.Drive(10));
+            //Console.WriteLine(c.Drive(15));
+            //Console.WriteLine(s.Drive(20));
+            ////v.Stop();
+            //c.Stop();
+            //s.Stop();
 
-            Console.WriteLine(v.Drive(10));
-            Console.WriteLine(c.Drive(15));
-            //v.Stop();
-            c.Stop(); 
+            //Console.WriteLine(s.SpecialMethod());
+            //Console.WriteLine(c.SpecialMethod());
+            //Console.WriteLine(v.SpecialMethod());
+
+            List<IDrivable> vehicles = new List<IDrivable>
+            {
+                v,
+                c,
+                s
+            };
+
+            foreach (IDrivable vehicle in vehicles)
+            {
+                Console.WriteLine(vehicle.Drive(50));
+
+
+
+                //Unsafe cast
+                //Saab saab = (Saab)vehicle;
+
+                //Saab saab = vehicle as Saab;
+                //if (saab != null)
+
+                //if(vehicle is Saab)
+                //{
+                //    Saab saab = (Saab)vehicle;
+                //    Console.WriteLine(saab.SpecialMethod());
+                //}
+                if(vehicle is Saab castedToSaab)
+                    Console.WriteLine(castedToSaab.SpecialMethod());
+            }
 
         }
 
