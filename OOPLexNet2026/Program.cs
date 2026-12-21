@@ -10,6 +10,8 @@
 
             Console.WriteLine(v.Drive(10));
             Console.WriteLine(c.Drive(15));
+            //v.Stop();
+            c.Stop(); 
 
         }
 

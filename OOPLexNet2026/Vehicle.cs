@@ -19,12 +19,17 @@ namespace OOPLexNet2026
         }
     }
 
-    internal class Car : Vehicle, IDrivable
+    internal class Car : Vehicle, IDrivable, IStoppable
     {
         public string CarModel { get; set; }
         public Car(string brand, string carmodel) : base(brand)
         {
             CarModel = carmodel;
+        }
+
+        public void Stop()
+        {
+            Console.WriteLine("Car stopped!");
         }
     }
 }
