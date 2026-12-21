@@ -4,7 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Person p = new Person(); 
+            //Part1();
+
+        }
+
+        private static void Part1()
+        {
+            Person p = new Person();
             p.Name = "Kalle";
             //p.Salary = 20000; 
             //p.Department = "HR"; 
@@ -20,13 +26,13 @@
             Employee admin = new Admin();
             Person admin2 = new Admin();
             Admin admin3 = new Admin();
-            SuperAdmin superadmin = new SuperAdmin(); 
+            SuperAdmin superadmin = new SuperAdmin();
 
-            DoSomething(p); 
-            DoSomething(e); 
-            DoSomething(a); 
-            DoSomething(admin); 
-            DoSomething(admin2); 
+            DoSomething(p);
+            DoSomething(e);
+            DoSomething(a);
+            DoSomething(admin);
+            DoSomething(admin2);
             DoSomething(admin3);
 
             List<Person> people = new List<Person>
@@ -39,7 +45,6 @@
                 admin3,
                 superadmin
             };
-
         }
 
         private static void DoSomething(object p)
