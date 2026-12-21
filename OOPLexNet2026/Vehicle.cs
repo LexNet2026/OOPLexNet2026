@@ -9,10 +9,13 @@ namespace OOPLexNet2026
     {
         private int _fuel = 50;
 
+        protected bool ProtectedBool; 
+
         public abstract string Turn();
 
         public virtual string Drive(int distance)
         {
+            ProtectedBool = false; 
             _fuel -= 5; 
             return $"{GetType().Name} drove for {distance} km {_fuel} units of fuel remaining";
         }
@@ -28,11 +31,12 @@ namespace OOPLexNet2026
 
         public override string Turn()
         {
+            ProtectedBool = true;
             return "Turning";
         }
     }
 
-    internal class Car : Vehicle, IDrivable, IStoppable
+    internal /*sealed*/ class Car : Vehicle, IDrivable, IStoppable
     {
         public string CarModel { get; set; }
         public Car(string brand, string carmodel) : base(brand)
@@ -42,6 +46,7 @@ namespace OOPLexNet2026
 
         public override string Drive(int distance)
         {
+            ProtectedBool = false; 
             return $"{base.Drive(distance)} in car";
         }
 
