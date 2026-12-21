@@ -13,7 +13,7 @@ namespace OOPLexNet2026
             Brand = brand;
         }
 
-        public string Drive(int distance)
+        public virtual string Drive(int distance)
         {
             return $"{GetType().Name} drove for {distance} km";
         }
@@ -25,6 +25,11 @@ namespace OOPLexNet2026
         public Car(string brand, string carmodel) : base(brand)
         {
             CarModel = carmodel;
+        }
+
+        public override string Drive(int distance)
+        {
+            return $"{base.Drive(distance)} in car";
         }
 
         public void Stop()
