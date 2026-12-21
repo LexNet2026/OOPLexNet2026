@@ -5,6 +5,11 @@
         static void Main(string[] args)
         {
             //Part1();
+            Vehicle v = new Vehicle("Volvo");
+            Car c = new Car("BMW", "E39");
+
+            Console.WriteLine(v.Drive(10));
+            Console.WriteLine(c.Drive(15));
 
         }
 

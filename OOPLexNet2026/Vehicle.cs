@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace OOPLexNet2026
+{
+    internal class Vehicle
+    {
+        public string Brand { get; set; }
+
+        public Vehicle(string brand)
+        {
+            Brand = brand;
+        }
+
+        public string Drive(int distance)
+        {
+            return $"{GetType().Name} drove for {distance} km"; 
+        }
+    }
+
+    internal class Car : Vehicle
+    {
+        public string CarModel { get; set; }
+        public Car(string brand, string carmodel) : base(brand)
+        {
+            CarModel = carmodel;
+        }
+    }
+}
