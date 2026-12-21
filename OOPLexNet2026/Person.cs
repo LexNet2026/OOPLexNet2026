@@ -16,4 +16,8 @@ namespace OOPLexNet2026
     {
         public string Department { get; set; } = string.Empty; 
     }
+    internal class SuperAdmin : Person
+    {
+        public string SuperCoolThing { get; set; } = string.Empty; 
+    }
 }

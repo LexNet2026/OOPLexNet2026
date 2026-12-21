@@ -15,7 +15,36 @@
             Admin a = new Admin();
             a.Name = "Kim";
             a.Salary = 30000;
-            a.Department = "IT"; 
+            a.Department = "IT";
+
+            Employee admin = new Admin();
+            Person admin2 = new Admin();
+            Admin admin3 = new Admin();
+            SuperAdmin superadmin = new SuperAdmin(); 
+
+            DoSomething(p); 
+            DoSomething(e); 
+            DoSomething(a); 
+            DoSomething(admin); 
+            DoSomething(admin2); 
+            DoSomething(admin3);
+
+            List<Person> people = new List<Person>
+            {
+                p,
+                e,
+                a,
+                admin,
+                admin2,
+                admin3,
+                superadmin
+            };
+
+        }
+
+        private static void DoSomething(object p)
+        {
+            Console.WriteLine(p);
         }
     }
 }
