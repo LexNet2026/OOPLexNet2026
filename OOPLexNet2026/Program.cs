@@ -26,11 +26,14 @@
                 s
             };
 
-            foreach (IDrivable vehicle in vehicles)
+            foreach (Vehicle vehicle in vehicles)
             {
                 Console.WriteLine(vehicle.Drive(50));
-
-
+                Console.WriteLine(vehicle.Turn());
+                Console.WriteLine(vehicle.Drive(50));
+                Console.WriteLine(vehicle.Turn());
+                Console.WriteLine(vehicle.Drive(50));
+                Console.WriteLine(vehicle.Turn());
 
                 //Unsafe cast
                 //Saab saab = (Saab)vehicle;
@@ -43,7 +46,7 @@
                 //    Saab saab = (Saab)vehicle;
                 //    Console.WriteLine(saab.SpecialMethod());
                 //}
-                if(vehicle is Saab castedToSaab)
+                if (vehicle is Saab castedToSaab)
                     Console.WriteLine(castedToSaab.SpecialMethod());
             }
 

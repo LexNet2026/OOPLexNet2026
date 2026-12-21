@@ -4,7 +4,20 @@ using System.Text;
 
 namespace OOPLexNet2026
 {
-    internal class Vehicle : IDrivable
+
+    internal abstract class AbstractVehicle : IDrivable
+    {
+        private int _fuel = 50;
+
+        public abstract string Turn();
+
+        public virtual string Drive(int distance)
+        {
+            _fuel -= 5; 
+            return $"{GetType().Name} drove for {distance} km {_fuel} units of fuel remaining";
+        }
+    }
+    internal class Vehicle : AbstractVehicle
     {
         public string Brand { get; set; }
 
@@ -13,9 +26,9 @@ namespace OOPLexNet2026
             Brand = brand;
         }
 
-        public virtual string Drive(int distance)
+        public override string Turn()
         {
-            return $"{GetType().Name} drove for {distance} km";
+            return "Turning";
         }
     }
 
